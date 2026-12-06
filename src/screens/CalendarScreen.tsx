@@ -232,7 +232,7 @@ const styles = StyleSheet.create({
     shadowRadius: 4,
     elevation: 2,
   },
-  navText: { fontSize: 16, color: '#6C63FF' },
+  navText: { fontSize: 16, color: '#B8731F' },
   monthTitle: { fontSize: 18, fontWeight: '700', color: '#333' },
   dayHeaderRow: { flexDirection: 'row', marginBottom: 8 },
   dayHeaderCell: { flex: 1, alignItems: 'center' },
@@ -246,11 +246,11 @@ const styles = StyleSheet.create({
     padding: 2,
   },
   todayCell: {
-    backgroundColor: '#6C63FF15',
+    backgroundColor: '#B8731F15',
     borderRadius: 8,
   },
   dayNumber: { fontSize: 14, fontWeight: '500', color: '#333' },
-  todayNumber: { color: '#6C63FF', fontWeight: '700' },
+  todayNumber: { color: '#B8731F', fontWeight: '700' },
   dotsRow: { flexDirection: 'row', gap: 2, marginTop: 2 },
   dot: { width: 5, height: 5, borderRadius: 3 },
   legend: {

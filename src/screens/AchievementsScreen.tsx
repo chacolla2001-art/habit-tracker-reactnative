@@ -43,7 +43,7 @@ const ACHIEVEMENTS: AchievementDef[] = [
     check: (ctx) => ctx.maxStreak >= 30 },
   { id: 'streak_60', title: 'Dos meses', description: 'Racha de 60 días', icon: '🏅', color: '#FF69B4',
     check: (ctx) => ctx.maxStreak >= 60 },
-  { id: 'streak_100', title: 'Centenario', description: 'Racha de 100 días', icon: '👑', color: '#6C63FF',
+  { id: 'streak_100', title: 'Centenario', description: 'Racha de 100 días', icon: '👑', color: '#B8731F',
     check: (ctx) => ctx.maxStreak >= 100 },
   { id: 'comp_10', title: 'Constante', description: '10 registros totales', icon: '📝', color: '#4ECDC4',
     check: (ctx) => ctx.totalCompletions >= 10 },
@@ -59,7 +59,7 @@ const ACHIEVEMENTS: AchievementDef[] = [
     check: (ctx) => ctx.habitCount >= 5 },
   { id: 'habits_10', title: 'Máquina', description: '10 hábitos activos', icon: '⚡', color: '#FFD93D',
     check: (ctx) => ctx.habitCount >= 10 },
-  { id: 'all_today', title: 'Día perfecto', description: 'Todos los hábitos completados hoy', icon: '🌟', color: '#6C63FF',
+  { id: 'all_today', title: 'Día perfecto', description: 'Todos los hábitos completados hoy', icon: '🌟', color: '#B8731F',
     check: (ctx) => ctx.allCompletedToday && ctx.habitCount > 0 },
 ];
 
@@ -173,7 +173,7 @@ const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: '#F5F5F5' },
   content: { padding: 16, paddingBottom: 40 },
   summaryCard: {
-    backgroundColor: '#6C63FF',
+    backgroundColor: '#B8731F',
     borderRadius: 14,
     padding: 20,
     alignItems: 'center',

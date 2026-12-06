@@ -2,7 +2,7 @@ export const CATEGORIES = [
   { key: 'Salud', color: '#FF6B6B', icon: '❤️' },
   { key: 'Ejercicio', color: '#FF8C42', icon: '💪' },
   { key: 'Educación', color: '#4ECDC4', icon: '📚' },
-  { key: 'Productividad', color: '#6C63FF', icon: '⚡' },
+  { key: 'Productividad', color: '#B8731F', icon: '⚡' },
   { key: 'Bienestar', color: '#A8E6CF', icon: '🌿' },
   { key: 'Social', color: '#FFD93D', icon: '👥' },
 ] as const;

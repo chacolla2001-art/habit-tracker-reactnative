@@ -234,7 +234,7 @@ export default function StatsScreen() {
                     styles.trendBar,
                     {
                       height: Math.max(2, (val / maxMonthly) * 60),
-                      backgroundColor: val > 0 ? '#6C63FF' : '#E8E8E8',
+                      backgroundColor: val > 0 ? '#B8731F' : '#E8E8E8',
                     },
                   ]}
                 />
@@ -332,7 +332,7 @@ const styles = StyleSheet.create({
   emptyTitle: { fontSize: 20, fontWeight: '700', color: '#333', marginBottom: 8 },
   emptySubtitle: { fontSize: 14, color: '#999', textAlign: 'center' },
   reportCard: {
-    backgroundColor: '#6C63FF',
+    backgroundColor: '#B8731F',
     borderRadius: 14,
     padding: 18,
     marginBottom: 14,
@@ -359,7 +359,7 @@ const styles = StyleSheet.create({
   barColumn: { flex: 1, alignItems: 'center', marginHorizontal: 2 },
   barValue: { fontSize: 10, color: '#888', marginBottom: 4 },
   barBg: { width: '70%', height: 80, backgroundColor: '#F0F0F0', borderRadius: 4, justifyContent: 'flex-end', overflow: 'hidden' },
-  barFill: { width: '100%', backgroundColor: '#6C63FF', borderRadius: 4 },
+  barFill: { width: '100%', backgroundColor: '#B8731F', borderRadius: 4 },
   barLabel: { fontSize: 10, color: '#999', marginTop: 4 },
   trendChart: { flexDirection: 'row', alignItems: 'flex-end', height: 64, gap: 2 },
   trendBar: { flex: 1, borderRadius: 2, minWidth: 4 },
@@ -368,7 +368,7 @@ const styles = StyleSheet.create({
   categoryBarBg: { flex: 1, height: 14, backgroundColor: '#F0F0F0', borderRadius: 7, overflow: 'hidden', marginHorizontal: 8 },
   categoryBarFill: { height: 14, borderRadius: 7 },
   categoryCount: { width: 24, fontSize: 12, color: '#888', textAlign: 'right' },
-  bestDayText: { fontSize: 32, fontWeight: '800', color: '#6C63FF', textAlign: 'center' },
+  bestDayText: { fontSize: 32, fontWeight: '800', color: '#B8731F', textAlign: 'center' },
   bestDaySubtext: { fontSize: 12, color: '#999', textAlign: 'center', marginTop: 4 },
   card: {
     backgroundColor: '#fff',
@@ -395,7 +395,7 @@ const styles = StyleSheet.create({
     padding: 10,
     marginBottom: 8,
   },
-  noteHabit: { fontSize: 12, fontWeight: '700', color: '#6C63FF' },
+  noteHabit: { fontSize: 12, fontWeight: '700', color: '#B8731F' },
   noteText: { fontSize: 13, color: '#555', marginTop: 2 },
   noteDate: { fontSize: 10, color: '#BBB', marginTop: 4 },
   exportBtn: {
@@ -404,8 +404,8 @@ const styles = StyleSheet.create({
     padding: 16,
     alignItems: 'center',
     borderWidth: 2,
-    borderColor: '#6C63FF',
+    borderColor: '#B8731F',
     marginTop: 6,
   },
-  exportText: { fontSize: 15, fontWeight: '700', color: '#6C63FF' },
+  exportText: { fontSize: 15, fontWeight: '700', color: '#B8731F' },
 });

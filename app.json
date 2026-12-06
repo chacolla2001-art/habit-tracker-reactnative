@@ -7,14 +7,14 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "splash": {
-      "backgroundColor": "#6C63FF"
+      "backgroundColor": "#B8731F"
     },
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#6C63FF"
+        "backgroundColor": "#B8731F"
       },
       "package": "com.rybak.habittracker"
     }

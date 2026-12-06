@@ -18,7 +18,7 @@ function HomeTabs() {
   return (
     <Tab.Navigator
       screenOptions={{
-        tabBarActiveTintColor: '#6C63FF',
+        tabBarActiveTintColor: '#B8731F',
         tabBarInactiveTintColor: '#999',
         tabBarStyle: {
           backgroundColor: '#fff',
@@ -33,7 +33,7 @@ function HomeTabs() {
           paddingTop: 4,
         },
         tabBarLabelStyle: { fontSize: 11, fontWeight: '600' },
-        headerStyle: { backgroundColor: '#6C63FF' },
+        headerStyle: { backgroundColor: '#B8731F' },
         headerTintColor: '#fff',
         headerTitleStyle: { fontWeight: '700' },
       }}
@@ -87,7 +87,7 @@ export default function AppNavigator() {
     <NavigationContainer>
       <Stack.Navigator
         screenOptions={{
-          headerStyle: { backgroundColor: '#6C63FF' },
+          headerStyle: { backgroundColor: '#B8731F' },
           headerTintColor: '#fff',
           headerTitleStyle: { fontWeight: '700' },
         }}

@@ -12,7 +12,7 @@ import { getHabit, saveHabit, getCompletionsForHabit } from '../storage/habitSto
 import { CATEGORIES, Completion } from '../models/types';
 
 const COLORS = [
-  '#6C63FF', '#FF6B6B', '#4ECDC4', '#FFD93D', '#FF8C42',
+  '#B8731F', '#FF6B6B', '#4ECDC4', '#FFD93D', '#FF8C42',
   '#A8E6CF', '#DDA0DD', '#87CEEB', '#F08080', '#98D8C8',
   '#FF69B4', '#20B2AA',
 ];
@@ -23,7 +23,7 @@ const TEMPLATES = [
   { name: 'Meditar', icon: '🧘', color: '#DDA0DD', targetDays: 7, category: 'Bienestar', description: '10-15 minutos de meditación' },
   { name: 'Beber 2L agua', icon: '💧', color: '#4ECDC4', targetDays: 7, category: 'Salud', description: 'Hidratación adecuada durante el día' },
   { name: 'Estudiar idiomas', icon: '🌍', color: '#A8E6CF', targetDays: 5, category: 'Educación', description: 'Práctica de idiomas con apps o libros' },
-  { name: 'Dormir 8 horas', icon: '🌙', color: '#6C63FF', targetDays: 7, category: 'Salud', description: 'Acostarse temprano para dormir bien' },
+  { name: 'Dormir 8 horas', icon: '🌙', color: '#B8731F', targetDays: 7, category: 'Salud', description: 'Acostarse temprano para dormir bien' },
 ];
 
 export default function HabitDetailScreen({ route, navigation }: any) {
@@ -324,7 +324,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     marginTop: 20,
   },
-  viewAllText: { color: '#6C63FF', fontSize: 13, fontWeight: '600' },
+  viewAllText: { color: '#B8731F', fontSize: 13, fontWeight: '600' },
   completionItem: {
     backgroundColor: '#fff',
     borderRadius: 10,

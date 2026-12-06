@@ -227,7 +227,7 @@ const styles = StyleSheet.create({
   },
   themeBadgeText: { fontSize: 18 },
   aboutSection: { padding: 16, alignItems: 'center' },
-  appName: { fontSize: 20, fontWeight: '800', color: '#6C63FF', marginBottom: 4 },
+  appName: { fontSize: 20, fontWeight: '800', color: '#B8731F', marginBottom: 4 },
   appVersion: { fontSize: 13, color: '#999', marginBottom: 8 },
   appDesc: { fontSize: 13, color: '#888', textAlign: 'center', lineHeight: 18 },
   importSection: {
@@ -260,7 +260,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 16,
     paddingVertical: 10,
     borderRadius: 8,
-    backgroundColor: '#6C63FF',
+    backgroundColor: '#B8731F',
   },
   importBtnText: { fontSize: 14, fontWeight: '600', color: '#fff' },
 });

@@ -88,7 +88,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 20,
     paddingVertical: 10,
     borderRadius: 8,
-    backgroundColor: '#6C63FF',
+    backgroundColor: '#B8731F',
   },
   saveText: { fontSize: 14, fontWeight: '600', color: '#fff' },
 });
